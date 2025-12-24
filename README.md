@@ -19,13 +19,6 @@ To overcome these rigid constraints, the paper examines recent advancements that
 ### 3. Computational Epistemology
 The paper frames these technical advancements through a philosophical lens. It compares the shift from static to dynamic grammars to the shift from deterministic finite automata to adaptive learning systems. By allowing the representation to evolve, GE mirrors the scientific process of refining theories and languages to better model reality (Evolutionary Epistemology).
 
-## Theoretical Framework
-
-The analysis is grounded in the intersection of computer science and philosophy:
-* **Symbolic Regression:** The practical application of GE to discover mathematical models.
-* **Formal Language Theory:** The impact of Chomsky's hierarchy and static syntax on search space exploration.
-* **Gödel & Turing:** Using historical context (Incompleteness Theorems, Oracle Machines) to illustrate the inherent limits of fixed formal systems.
-
 ## Future Directions
 
 The paper concludes by suggesting future research avenues where GE serves as a model for automated scientific discovery:
